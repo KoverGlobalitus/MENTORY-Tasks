@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles/style.css">
+    <title>Задание 4</title>
+</head>
+<body>
+  
+    <header>
+            <h1>Жумадилов Ильяс Сакенулы</h1>
+            <nav>
+                <a href="#about">Обо мне</a> <!--  Якорная навигация сделанная в Задание 2 -->
+                <a href="#skills">Навыки</a> <!--  Якорная навигация сделанная в Задание 2 -->
+                <a href="#contacts">Контакты</a> <!--  Якорная навигация сделанная в Задание 2 -->
+            </nav>
+    </header>
+
+    <main>
+        <section >
+          <h2 id="about">Обо мне</h2>  
+          <p>
+        Меня зовут Ильяс. Я окончил колледж и в данный момент обучаюсь 
+        в университете по IT-направлению. Работаю в сфере полиграфии. Играю в Dota 2, но также люблю и другие игры.
+        В будущем хочу развиваться и работать в сфере веб-разработки.
+          </p>
+        </section>
+        <section id="skills">
+            <h2>Навыки</h2>
+            <ul>
+                <li>HTML - beginner</li>
+                <li>CSS - beginner</li>
+                <li>Js - beginner</li>
+                <li>Figma - beginner</li>
+                <li>Adobe Illustrator - beginner</li>
+                <li>dota 2 - 4000k </li>  Список
+            </ul>
+        </section>
+    </main>
+
+    <form id="select_form" action="./submit" method="post">
+        <label for="username">Имя:</label>
+        <input id="username" type="text" name="username" required placeholder="Введите имя">
+
+                <label for="email">Email:</label>
+        <input id="email" type="email" name="email" required placeholder="Введите почту">
+
+        <label for="course_select">Выберите курс:</label>
+        <select name="course" id="course_select" required>
+            <option value="" disabled selected>Выберите курс</option>
+            <option value="junior_frontend">Junior front-end development</option>
+            <option value="middle_frontend">Middle front-end development</option>
+        </select>
+
+        <button type="submit">Отправить</button>
+
+
+    </form>
+
+    <footer id="contacts">
+    <P>Контакты: ilias.zumadilov@gmail.com (пример)</P>
+    <P>Телефон: +7 777 777 77-77</P>
+    <P>Адрес: город Астана</P>
+
+<img class="github_icon" src="./images/Github_icon.svg" alt="github">
+
+<a href="https://github.com/KoverGlobalitus">Мой Git Hub</a>
+    </footer>
+
+    
+</body>
+</html>
