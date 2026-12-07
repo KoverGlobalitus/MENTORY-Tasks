@@ -1,0 +1,63 @@
+* {
+    margin: 0%;
+    padding: 0%;
+}
+
+header {
+    background-color:#f1f5f9;
+    color: #1e293b;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 2px solid #1e293b;
+    border-radius: 10px;
+}
+
+header h1 {
+    font-size: 28px;
+}
+
+nav {
+    display: flex;
+    gap: 45px;
+}
+
+nav a {
+    color: #1e293b;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+img {
+    max-width: 100%;
+}
+
+.github_icon {
+    width: 200px;
+    height: 200px;
+}
+
+.container {
+    width: 320px;
+    margin: 30px auto;
+    background-color: #dce3f5;
+    border: 2px dashed #5269c9;
+}
+
+.card {
+    width: 100%;
+    padding: 20px;
+    border: 2px solid #5269c9;
+    background-color: #aebdf5;
+}
+
+.fixed {
+    box-sizing: border-box;
+    background-color: #a8dfbd;
+    border-color: #30945a;
+}
