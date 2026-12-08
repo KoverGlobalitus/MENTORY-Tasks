@@ -9,6 +9,8 @@ img {
     height: auto;
 }
 
+/* Адаптивность шапки */
+
 header {
     display: flex;
     flex-direction: column;
@@ -43,6 +45,8 @@ header {
     width: 200px;
 }
 
+
+/* Адаптивность карточкек */
 .resources {
     display: grid;
     grid-template-columns: 1fr;
