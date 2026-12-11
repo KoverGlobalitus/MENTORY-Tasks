@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CodeStart — учебный сервис для начинающих веб-разработчиков.">
+    <meta name="theme-color" content="#17243a">
+    <title>CodeStart — обучение веб-разработке</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./style/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-content">
+            <a class="logo" href="#home">CodeStart</a>
+            <nav aria-label="Главная навигация">
+                <a href="#about">О сервисе</a>
+                <a href="#benefits">Преимущества</a>
+                <a href="#courses">Курсы</a>
+                <a href="#application">Заявка</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero container" id="home">
+            <div>
+                <p class="eyebrow">ТВОЙ СТАРТ В IT</p>
+                <h1>Научись создавать сайты с нуля</h1>
+                <p>CodeStart — учебный сервис для тех, кто хочет освоить веб-разработку и получить первые практические навыки.</p>
+                <a class="button" href="#courses">Посмотреть программы</a>
+            </div>
+            <img src="https://placehold.co/500x320/243957/ffffff?text=CodeStart" alt="Иллюстрация учебной платформы CodeStart">
+        </section>
+
+        <section class="section container" id="about">
+            <h2>О нашем сервисе</h2>
+            <p>Мы предлагаем последовательное обучение веб-разработке. Изучайте теорию, выполняйте практические задания и создавайте собственные проекты.</p>
+        </section>
+
+        <section class="section advantages" id="benefits">
+            <div class="container">
+                <h2>Почему выбирают нас?</h2>
+                <div class="grid">
+                    <article class="card">
+                        <h3>Практика</h3>
+                        <p>Закрепляйте знания с помощью реальных учебных проектов.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Понятное обучение</h3>
+                        <p>Материал разделён на последовательные этапы.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Гибкий график</h3>
+                        <p>Изучайте материалы в удобное для вас время.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section container" id="courses">
+            <h2>Наши программы</h2>
+            <div class="grid">
+                <article class="card">
+                    <span class="tag">Начальный уровень</span>
+                    <h3>HTML и CSS</h3>
+                    <p>Структура сайтов, стилизация, Flexbox и Grid.</p>
+                    <p class="duration">Продолжительность: 4 недели</p>
+                </article>
+                <article class="card">
+                    <span class="tag">Базовый уровень</span>
+                    <h3>JavaScript</h3>
+                    <p>Переменные, функции, условия и основы программирования.</p>
+                    <p class="duration">Продолжительность: 6 недель</p>
+                </article>
+                <article class="card">
+                    <span class="tag">Практика</span>
+                    <h3>Frontend Start</h3>
+                    <p>Создание адаптивных интерфейсов и учебных проектов.</p>
+                    <p class="duration">Продолжительность: 8 недель</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section application" id="application">
+            <div class="container form-container">
+                <h2>Оставить заявку</h2>
+                <p>Заполните форму, чтобы выразить интерес к обучению.</p>
+                <form action="#application" method="get">
+                    <label for="name">Ваше имя</label>
+                    <input id="name" name="name" type="text" placeholder="Введите имя" required minlength="2">
+
+                    <label for="email">Электронная почта</label>
+                    <input id="email" name="email" type="email" placeholder="example@mail.com" required>
+
+                    <label for="course">Выберите программу</label>
+                    <select id="course" name="course" required>
+                        <option value="" selected disabled>Выберите курс</option>
+                        <option value="html-css">HTML и CSS</option>
+                        <option value="javascript">JavaScript</option>
+                        <option value="frontend">Frontend Start</option>
+                    </select>
+
+                    <button class="button" type="submit">Отправить заявку</button>
+                </form>
+                <p class="form-note">Учебная демонстрация: форма проверяет введённые данные браузером, но не отправляет их на сервер.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>CodeStart — учебный проект по веб-разработке.</p>
+            <a href="#home">Вернуться наверх ↑</a>
+            <p>© 2026 CodeStart</p>
+        </div>
+    </footer>
+</body>
+</html>
