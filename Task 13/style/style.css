@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Адаптивность шапки */
+
+header {
+    display: flex;
+    flex-direction: column;
+}
+
+@media (min-width: 1000px) { 
+    header {
+    flex-direction: row;
+    }
+}
+
+.github_icon {
+    width: 120px;
+    height: 120px;
+}
+
+.cards {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    width: 400px;
+    padding: 20px;
+    border: 1px solid black;
+    border-radius: 10px;
+    animation: appear 1s ease;
+
+}
+.card-img {
+    width: 200px;
+}
+
+
+/* Адаптивность карточкек */
+.resources {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    
+}
+
+@media (min-width: 768px) {
+    .resources {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (min-width: 1280px) {
+    .resources {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+.resource-card {
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 5px;
+    position: relative;
+    animation: appear 1s ease;
+
+}
+
+.badge  {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+
+button {
+    /* transition на кнопке */
+    transition: background-color 1s ease;
+}
+
+/* Состояния кнопки */
+button:hover {
+    background-color: blue;
+}
+
+button:focus-visible {
+    outline: 3px solid red;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Кейфрейм */
+@keyframes appear {
+    0% {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0px);
+    }
+}
+
